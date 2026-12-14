@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunavera — Boutique Hotel by the Sea | Concept by Webster</title>
+<meta name="description" content="Lunavera is a fictional 18-room boutique hotel above the sea, designed by Webster to show what a commission-free direct-booking hotel website can look like.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Lunavera — Boutique Hotel by the Sea (concept by Webster)">
+<meta property="og:description" content="A concept direct-booking hotel website by Webster.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200&q=70&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Elementor: container (row) > text-editor + button -->
+<div class="concept-bar">
+  <p>Concept design by <a href="https://websterwebsite.com/">Webster</a> — Lunavera is a fictional hotel. This is what your direct-booking website could look like.</p>
+</div>
+
+<!-- Elementor: container (row, sticky) > image (logo) + nav-menu + button -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="Lunavera home"><span class="logo-mark">L</span><span>LUNAVERA</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#rooms">Rooms</a>
+      <a href="#dining">Dining &amp; Spa</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#location">Location</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-cta">
+      <span class="lang">EN · IT · DE</span>
+      <a class="btn btn-accent btn-sm" href="#book">Book direct</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Elementor: container (column, full-bleed background image + HTML widget for WebGL) > heading + text + form -->
+<section class="hero" aria-label="Welcome">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=2000&q=75&auto=format&fit=crop" alt="Infinity pool on a cliff terrace above a turquoise sea at Lunavera" fetchpriority="high">
+  <canvas class="hero-gl" aria-hidden="true"></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-inner">
+    <p class="kicker light reveal">Boutique hotel · 18 rooms · above the sea</p>
+    <h1 class="reveal">Wake up<br><em>above the blue.</em></h1>
+    <p class="hero-lead reveal">Sea-view suites carved into the cliff, a terrace kitchen that cooks what the boats bring in, and the best rate when you book with us directly.</p>
+    <form class="booking-bar reveal" id="book" aria-label="Check availability">
+      <label class="field"><span>Arrival</span><input type="date" name="arrival" required></label>
+      <label class="field"><span>Departure</span><input type="date" name="departure" required></label>
+      <label class="field"><span>Guests</span>
+        <select name="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select>
+      </label>
+      <button class="btn btn-accent" type="submit">Check availability</button>
+      <p class="booking-note" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  <a class="scroll-cue" href="#direct" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- Elementor: container (row, wrap) > icon-box ×4 -->
+<section class="perks" id="direct" aria-labelledby="perks-title">
+  <div class="wrap">
+    <h2 class="sr-only" id="perks-title">Why book direct</h2>
+    <div class="perk-row">
+      <div class="perk reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg>
+        <div><h3>Best rate, guaranteed</h3><p>Always lower than the booking sites.</p></div>
+      </div>
+      <div class="perk reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div><h3>Late check-out</h3><p>Until 1 pm, on us, when you book here.</p></div>
+      </div>
+      <div class="perk reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8l-1 7a3 3 0 0 1-6 0zM12 12v8M8 22h8"/></svg>
+        <div><h3>Welcome aperitivo</h3><p>A glass on the terrace at sunset.</p></div>
+      </div>
+      <div class="perk reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+        <div><h3>No booking fees</h3><p>Pay the hotel, not a platform.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row) > image + container (column) > heading + text + counter ×3 -->
+<section class="intro section" aria-labelledby="intro-title">
+  <div class="wrap split">
+    <div class="split-media reveal">
+      <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200&q=75&auto=format&fit=crop" alt="Colourful cliffside village above the sea near Lunavera" loading="lazy">
+    </div>
+    <div class="split-text">
+      <p class="kicker reveal">Our story</p>
+      <h2 id="intro-title" class="reveal">A family house that learned to <em>host the world.</em></h2>
+      <p class="reveal">Three generations kept this house on the cliff. Today it has eighteen rooms, each facing the water, and the same rule as always: you should feel like a guest of the family, not a booking number.</p>
+      <div class="stats">
+        <div class="stat reveal"><strong data-count="18">18</strong><span>rooms, all sea-view</span></div>
+        <div class="stat reveal"><strong data-count="200" data-suffix=" m">200 m</strong><span>to the beach steps</span></div>
+        <div class="stat reveal"><strong data-count="9.6" data-decimals="1">9.6</strong><span>guest score</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row, wrap) > image-box ×3 (tilt via Motion Effects) -->
+<section class="rooms section alt" id="rooms" aria-labelledby="rooms-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker reveal">Rooms &amp; suites</p>
+      <h2 id="rooms-title" class="reveal">Every room <em>faces the sea.</em></h2>
+    </div>
+    <div class="card-row">
+      <article class="room-card tilt reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=900&q=75&auto=format&fit=crop" alt="Bright double room with a large window over the bay" loading="lazy"></div>
+        <div class="room-body">
+          <h3>Sea View Double</h3>
+          <p class="room-meta">2 guests · 24 m² · balcony</p>
+          <p class="room-price">from <strong>€240</strong> / night</p>
+          <a class="text-link" href="#book">Check dates</a>
+        </div>
+      </article>
+      <article class="room-card tilt reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=900&q=75&auto=format&fit=crop" alt="Terrace suite with sun loungers and mountain views" loading="lazy"></div>
+        <div class="room-body">
+          <h3>Terrace Suite</h3>
+          <p class="room-meta">2–3 guests · 38 m² · private terrace</p>
+          <p class="room-price">from <strong>€360</strong> / night</p>
+          <a class="text-link" href="#book">Check dates</a>
+        </div>
+      </article>
+      <article class="room-card tilt reveal">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=900&q=75&auto=format&fit=crop" alt="Panoramic suite with floor-to-ceiling windows over the ocean" loading="lazy"></div>
+        <div class="room-body">
+          <h3>Cliff Panorama Suite</h3>
+          <p class="room-meta">4 guests · 56 m² · plunge pool</p>
+          <p class="room-price">from <strong>€520</strong> / night</p>
+          <a class="text-link" href="#book">Check dates</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row, wrap) > container (column, background image) > heading + text ×3 -->
+<section class="experiences section" id="dining" aria-labelledby="exp-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker reveal">Dining &amp; spa</p>
+      <h2 id="exp-title" class="reveal">Slow days, <em>long dinners.</em></h2>
+    </div>
+    <div class="exp-row">
+      <article class="exp reveal">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=75&auto=format&fit=crop" alt="Terrace restaurant tables beside the water at dusk" loading="lazy">
+        <div class="exp-text"><h3>Terrazza kitchen</h3><p>Today's catch, lemons from the garden and a wine list from the hills behind us.</p></div>
+      </article>
+      <article class="exp reveal">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=75&auto=format&fit=crop" alt="Relaxing massage treatment in the Lunavera spa" loading="lazy">
+        <div class="exp-text"><h3>Salt &amp; stone spa</h3><p>Two treatment rooms, a steam bath and massages booked straight from your room.</p></div>
+      </article>
+      <article class="exp reveal">
+        <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=900&q=75&auto=format&fit=crop" alt="Infinity pool at sunset with loungers" loading="lazy">
+        <div class="exp-text"><h3>The infinity pool</h3><p>Heated from April to October, open from sunrise until the last guest leaves.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row, wrap) > image ×5 (gallery) -->
+<section class="gallery section alt" id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker reveal">Gallery</p>
+      <h2 id="gallery-title" class="reveal">A look <em>around the house.</em></h2>
+    </div>
+    <div class="gallery-row">
+      <img class="g-wide reveal" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=75&auto=format&fit=crop" alt="Pool surrounded by palms and mountains" loading="lazy">
+      <img class="g-narrow reveal" src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=800&q=75&auto=format&fit=crop" alt="White steps and bougainvillea on the way down to the sea" loading="lazy">
+      <img class="g-narrow reveal" src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=75&auto=format&fit=crop" alt="Suite bedroom with soft evening light" loading="lazy">
+      <img class="g-wide reveal" src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=1200&q=75&auto=format&fit=crop" alt="Wooden pool deck facing the open sea" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row, wrap) > testimonial ×3 -->
+<section class="reviews section" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker reveal">Guest words · sample reviews for this concept</p>
+      <h2 id="reviews-title" class="reveal">They come back <em>for the mornings.</em></h2>
+    </div>
+    <div class="card-row">
+      <figure class="quote reveal"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>“Breakfast on the terrace, the sea right below us. We booked the next summer before we left.”</blockquote><figcaption>Sample guest · Munich</figcaption></figure>
+      <figure class="quote reveal"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>“Booking directly was cheaper and they had a bottle waiting in the room. Small hotel, huge heart.”</blockquote><figcaption>Sample guest · London</figcaption></figure>
+      <figure class="quote reveal"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>“The panorama suite is worth every euro. The pool at sunset is unreal.”</blockquote><figcaption>Sample guest · Vienna</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row) > google-map + container (column) > heading + icon-list -->
+<section class="location section alt" id="location" aria-labelledby="loc-title">
+  <div class="wrap split">
+    <div class="split-text">
+      <p class="kicker reveal">Location</p>
+      <h2 id="loc-title" class="reveal">Easy to reach, <em>hard to leave.</em></h2>
+      <ul class="icon-list reveal">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16l20-6-4 8H6zM8 10l2-6h4l-2 6"/></svg>55 min from the airport, private transfer on request</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20c3-2 6-2 9 0s6 2 9 0M3 15c3-2 6-2 9 0s6 2 9 0"/></svg>200 m of stone steps down to the beach</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>10 min walk to the old village and harbour</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="7" rx="2"/><path d="M6 11l2-4h8l2 4M7 18v2M17 18v2"/></svg>Free private parking for every room</li>
+      </ul>
+    </div>
+    <div class="split-media reveal">
+      <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=1200&q=75&auto=format&fit=crop" alt="Coastline and village view from the hotel road" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (column) > heading + accordion -->
+<section class="faq section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap narrow">
+    <div class="section-head">
+      <p class="kicker reveal">Good to know</p>
+      <h2 id="faq-title" class="reveal">Questions before <em>you arrive.</em></h2>
+    </div>
+    <details class="reveal"><summary>Is it cheaper to book on this website?</summary><p>Yes. We pay no commission to booking platforms when you book here, so we pass the saving on: the best available rate plus late check-out and a welcome aperitivo.</p></details>
+    <details class="reveal"><summary>What time are check-in and check-out?</summary><p>Check-in from 3 pm, check-out until 11 am (1 pm when you book direct).</p></details>
+    <details class="reveal"><summary>Can I cancel my booking?</summary><p>Free cancellation up to 14 days before arrival on flexible rates. Non-refundable rates are 10% lower.</p></details>
+    <details class="reveal"><summary>Do you have parking?</summary><p>Yes, free private parking for every room, plus EV charging.</p></details>
+  </div>
+</section>
+
+<!-- Elementor: container (column, background) > heading + button -->
+<section class="cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <h2 id="cta-title" class="reveal">Your room above the sea <em>is waiting.</em></h2>
+    <a class="btn btn-accent reveal" href="#book">Check availability</a>
+  </div>
+</section>
+</main>
+
+<!-- Elementor: container (row, wrap) > container ×3 (column) -->
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div class="footer-col">
+      <a class="logo light" href="#top"><span class="logo-mark">L</span><span>LUNAVERA</span></a>
+      <p>A fictional boutique hotel, designed as a concept.</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-title">Explore</h2>
+      <a href="#rooms">Rooms</a><a href="#dining">Dining &amp; Spa</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-title">Want a site like this?</h2>
+      <p>Commission-free direct booking, synced with Airbnb &amp; Booking.com.</p>
+      <a class="btn btn-ghost btn-sm" href="https://websterwebsite.com/">Built by Webster</a>
+    </div>
+  </div>
+  <p class="copy wrap">© <span class="year">2026</span> Webster concept design. Photos: Unsplash.</p>
+</footer>
+
+<script src="main.js"></script>
+<script src="hero-gl.js" defer></script>
+</body>
+</html>
