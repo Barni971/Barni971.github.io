@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Tram — Design Apartments in Lisbon | Concept by Webster</title>
+<meta name="description" content="Casa Tram is a fictional aparthotel in Lisbon, designed by Webster to show a commission-free direct-booking website with self check-in and long-stay offers.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Casa Tram — Lisbon apartments (concept by Webster)">
+<meta property="og:description" content="A concept direct-booking website for city apartments, by Webster.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=1200&q=70&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Elementor: container (row) > text-editor -->
+<div class="concept-bar">
+  <p>Concept design by <a href="https://websterwebsite.com/">Webster</a> — Casa Tram is a fictional aparthotel. This is what your direct-booking website could look like.</p>
+</div>
+
+<!-- Elementor: container (row, sticky) > heading (logo) + nav-menu + button -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="Casa Tram home"><span class="logo-dot"></span>casa<b>tram</b></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#apartments">Apartments</a>
+      <a href="#stay">The stay</a>
+      <a href="#neighbourhood">Neighbourhood</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-dark btn-sm" href="#book">Book direct −10%</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Elementor: container (row, wrap) > container (column) > heading + text + form ; HTML widget (3D carousel) -->
+<section class="hero" aria-label="Welcome">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="kicker reveal"><span class="pill">Alfama · Lisbon</span> 12 design apartments</p>
+      <h1 class="reveal">Live in Lisbon,<br><em>not just visit it.</em></h1>
+      <p class="hero-lead reveal">Sunny apartments on the old tram 28 line, with a real kitchen, a desk by the window and a code to let yourself in at any hour.</p>
+      <form class="booking-bar reveal" id="book" aria-label="Check availability">
+        <label class="field"><span>Check-in</span><input type="date" name="arrival" required></label>
+        <label class="field"><span>Check-out</span><input type="date" name="departure" required></label>
+        <label class="field small"><span>Guests</span><select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+        <button class="btn btn-accent" type="submit">Search</button>
+        <p class="booking-note" role="status" aria-live="polite"></p>
+      </form>
+      <ul class="hero-proof reveal">
+        <li><strong data-count="4.9" data-decimals="1">4.9</strong><span>average guest score</span></li>
+        <li><strong data-count="10" data-suffix="%">10%</strong><span>cheaper than the apps</span></li>
+        <li><strong>24/7</strong><span>self check-in</span></li>
+      </ul>
+    </div>
+    <div class="stage reveal" aria-hidden="true">
+      <div class="ring">
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=70&auto=format&fit=crop" alt="Bright apartment living room">
+        <img src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=600&q=70&auto=format&fit=crop" alt="Yellow Lisbon tram on a hill street">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600&q=70&auto=format&fit=crop" alt="Apartment bedroom with linen bedding">
+        <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=600&q=70&auto=format&fit=crop" alt="Twin bedroom in a city apartment">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=70&auto=format&fit=crop" alt="Yellow armchair in a design apartment">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&q=70&auto=format&fit=crop" alt="Open-plan apartment with kitchen">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=70&auto=format&fit=crop" alt="Hotel-style apartment bedroom">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=70&auto=format&fit=crop" alt="Sunny apartment lounge">
+      </div>
+      <div class="floor"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row) > heading (marquee) -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Self check-in</span><span>Fast Wi-Fi</span><span>Washer in every flat</span><span>Weekly cleaning</span><span>Long-stay discounts</span><span>No booking fees</span>
+    <span>Self check-in</span><span>Fast Wi-Fi</span><span>Washer in every flat</span><span>Weekly cleaning</span><span>Long-stay discounts</span><span>No booking fees</span>
+  </div>
+</div>
+
+<!-- Elementor: container (row, wrap) > image-box ×4 -->
+<section class="apartments section" id="apartments" aria-labelledby="apt-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker reveal">Apartments</p>
+        <h2 id="apt-title" class="reveal">Four layouts. <em>All with light.</em></h2>
+      </div>
+      <p class="section-lead reveal">Every flat has a full kitchen, a washing machine, a proper desk and air conditioning. Prices below are direct prices.</p>
+    </div>
+    <div class="apt-row">
+      <article class="apt tilt reveal">
+        <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&q=75&auto=format&fit=crop" alt="Compact studio bedroom with soft grey linen" loading="lazy">
+        <div class="apt-body"><h3>Studio</h3><p>2 guests · 28 m²</p><p class="price"><strong>€89</strong> / night</p></div>
+      </article>
+      <article class="apt tilt reveal">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&q=75&auto=format&fit=crop" alt="One-bedroom apartment living room with large windows" loading="lazy">
+        <div class="apt-body"><h3>One-bedroom</h3><p>2–3 guests · 46 m²</p><p class="price"><strong>€119</strong> / night</p></div>
+      </article>
+      <article class="apt tilt reveal">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=75&auto=format&fit=crop" alt="Two-bedroom apartment with an open-plan living area" loading="lazy">
+        <div class="apt-body"><h3>Two-bedroom</h3><p>4 guests · 70 m²</p><p class="price"><strong>€159</strong> / night</p></div>
+      </article>
+      <article class="apt tilt reveal">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=75&auto=format&fit=crop" alt="Penthouse lounge with designer furniture and a terrace door" loading="lazy">
+        <div class="apt-body"><h3>Terrace penthouse</h3><p>4 guests · 85 m² + terrace</p><p class="price"><strong>€219</strong> / night</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row, wrap) > icon-box ×4 -->
+<section class="stay section alt" id="stay" aria-labelledby="stay-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker reveal">The stay</p>
+        <h2 id="stay-title" class="reveal">Hotel comfort, <em>home freedom.</em></h2>
+      </div>
+    </div>
+    <div class="feature-row">
+      <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><h3>Self check-in</h3><p>Your door code arrives by email the day before. Land at 2 am? No problem.</p></div>
+      <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg><h3>Fibre Wi-Fi</h3><p>500 Mbps and a real desk. Many guests stay a month to work from here.</p></div>
+      <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"/></svg><h3>Local hosts</h3><p>Ana and Tiago live two streets away and reply on WhatsApp within minutes.</p></div>
+      <div class="feature reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12l-8 8-8-8 8-8zM12 8v8M8 12h8"/></svg><h3>Long-stay prices</h3><p>7+ nights: 10% off. 28+ nights: 25% off. Only on this website.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row, background image) > heading + text + button -->
+<section class="offer" aria-labelledby="offer-title">
+  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=2000&q=75&auto=format&fit=crop" alt="Sunlit apartment corner with a yellow armchair" loading="lazy">
+  <div class="wrap offer-inner">
+    <div class="offer-card reveal">
+      <p class="kicker">Direct-booking offer</p>
+      <h2 id="offer-title">Book here, save 10%. <em>Always.</em></h2>
+      <p>The booking apps take up to 18% of every stay. Book with us directly and we give most of that back to you.</p>
+      <a class="btn btn-dark" href="#book">Check my dates</a>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row) > image + container (column) > heading + icon-list -->
+<section class="hood section" id="neighbourhood" aria-labelledby="hood-title">
+  <div class="wrap split">
+    <div class="split-media reveal">
+      <img src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=1200&q=75&auto=format&fit=crop" alt="Yellow tram climbing a narrow street in Lisbon" loading="lazy">
+    </div>
+    <div class="split-text">
+      <p class="kicker reveal">Neighbourhood</p>
+      <h2 id="hood-title" class="reveal">Tram 28 stops <em>at the door.</em></h2>
+      <ul class="dist reveal">
+        <li><span>Miradouro de Santa Luzia</span><strong>3 min walk</strong></li>
+        <li><span>Lisbon Cathedral</span><strong>6 min walk</strong></li>
+        <li><span>Baixa &amp; Rossio</span><strong>9 min by tram</strong></li>
+        <li><span>Airport (metro or taxi)</span><strong>25 min</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (row, wrap) > testimonial ×3 -->
+<section class="reviews section alt" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker reveal">Sample reviews for this concept</p>
+        <h2 id="reviews-title" class="reveal">What guests <em>say.</em></h2>
+      </div>
+    </div>
+    <div class="review-row">
+      <figure class="review reveal"><blockquote>“Stayed five weeks working remotely. Faster Wi-Fi than at home and the view from the desk was ridiculous.”</blockquote><figcaption>Sample guest · Berlin · ★ 10</figcaption></figure>
+      <figure class="review reveal"><blockquote>“Booked direct for 10% less. Ana sent us her list of tascas — best dinners of the trip.”</blockquote><figcaption>Sample guest · Toronto · ★ 9.8</figcaption></figure>
+      <figure class="review reveal"><blockquote>“Spotless flat, quiet at night, and the tram outside is pure Lisbon.”</blockquote><figcaption>Sample guest · Milan · ★ 9.6</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Elementor: container (column) > heading + accordion -->
+<section class="faq section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap narrow">
+    <div class="section-head center">
+      <div>
+        <p class="kicker reveal">FAQ</p>
+        <h2 id="faq-title" class="reveal">Quick <em>answers.</em></h2>
+      </div>
+    </div>
+    <details class="reveal"><summary>How does self check-in work?</summary><p>After booking you get a door code and a short video guide. Check-in from 3 pm, any time of night.</p></details>
+    <details class="reveal"><summary>Is it really cheaper than Booking.com or Airbnb?</summary><p>Yes, always at least 10%. Booking here saves us the platform commission, and we pass it on to you.</p></details>
+    <details class="reveal"><summary>Is the city tourist tax included?</summary><p>Lisbon's tourist tax (€4 per adult per night, max 7 nights) is paid on arrival via a payment link.</p></details>
+    <details class="reveal"><summary>Can I store luggage?</summary><p>Yes, free luggage lockers in the building before check-in and after check-out.</p></details>
+  </div>
+</section>
+</main>
+
+<!-- Elementor: container (row, wrap) > container ×3 -->
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div class="footer-col">
+      <a class="logo light" href="#top"><span class="logo-dot"></span>casa<b>tram</b></a>
+      <p>A fictional aparthotel, designed as a concept.</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-title">Explore</h2>
+      <a href="#apartments">Apartments</a><a href="#stay">The stay</a><a href="#neighbourhood">Neighbourhood</a><a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-title">Want a site like this?</h2>
+      <p>Commission-free bookings, synced with Airbnb &amp; Booking.com.</p>
+      <a class="btn btn-accent btn-sm" href="https://websterwebsite.com/">Built by Webster</a>
+    </div>
+  </div>
+  <p class="copy wrap">© <span class="year">2026</span> Webster concept design. Photos: Unsplash.</p>
+</footer>
+
+<script src="main.js"></script>
+<script src="ring.js" defer></script>
+</body>
+</html>
