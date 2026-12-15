@@ -11,7 +11,7 @@
 <meta property="og:description" content="7 légkondicionált szoba a Jókai Mór utcában. Közvetlen foglalás a szállásadónál.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="wow.css">
 <script type="application/ld+json">
@@ -22,7 +22,7 @@
 <div class="wow-progress" aria-hidden="true"></div>
 <div class="demo-bar">Bemutató oldal – a Webster készítette, nem a(z) Füred Apartmanház hivatalos oldala.</div>
 
-<!-- Elementor: container (row) > heading(logo) + nav menu + button -->
+<!-- Elementor: container (row) > heading(logo) + nav menu + button ; background: --c-dark -->
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="#top">Füred <em>Apartmanház</em></a>
@@ -39,12 +39,15 @@
 </header>
 
 <main id="top">
-<!-- Elementor: container (row, wrap) > [heading, text, button ×2, icon list] + HTML widget (3D) ; background: gradient mesh + grain -->
-<section class="hero mesh-bg grain">
+<!-- Elementor: container (row, wrap) > [heading, text, button ×2, counter ×3] + HTML widget (3D) ; background: full-bleed image (Ken Burns) + blue gradient overlay -->
+<section class="hero grain">
+  <div class="hero-bg" aria-hidden="true">
+    <img class="kenburns" src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=1800&q=75" alt="Tóparti táj, hegyek a víz felett" width="1800" height="1200">
+  </div>
   <div class="wrap hero-row">
     <div class="hero-text">
-      <p class="kicker reveal">Apartmanház · Balatonfüred · Jókai Mór utca</p>
-      <h1 class="reveal">Apartman <span class="text-gradient">Balatonfüreden</span>,<br>pár percre az állomástól</h1>
+      <p class="kicker reveal">Balatonfüred, Jókai Mór utca 27.</p>
+      <h1 class="reveal">Apartman <span class="hl">Balatonfüreden</span>,<br>pár percre az állomástól</h1>
       <p class="lead reveal">Hét légkondicionált szoba, wifi és parkolás a város szívében. Foglaljon közvetlenül a szállásadónál, foglalási díj nélkül.</p>
       <div class="hero-btns reveal">
         <a class="btn btn-accent pulse" href="#foglalas" data-magnetic>Szabad időpontok / Foglalás</a>
@@ -52,15 +55,15 @@
       </div>
       <ul class="hero-trust reveal">
         <li><b data-count="4,6">4,6</b> Google értékelés</li>
-        <li><b data-count="7">7</b> szoba</li>
-        <li><b data-count="0" data-suffix=" Ft">0 Ft</b> foglalási díj</li>
+        <li><b data-count="9">9</b> vélemény</li>
+        <li><b data-count="7">7</b> légkondis szoba</li>
       </ul>
     </div>
     <div class="hero3d" data-scene="stay" aria-hidden="true"></div>
   </div>
 </section>
 
-<!-- Elementor: container (row) > marquee (HTML widget) -->
+<!-- Elementor: container (row) > marquee (HTML widget) ; background: --c-accent -->
 <div class="marquee band" aria-label="Előnyök">
   <div class="track"><span>Légkondicionált szobák</span><span>✦</span><span>Wifi</span><span>✦</span><span>Parkolás</span><span>✦</span><span>Közvetlen foglalás</span><span>✦</span><span>Nincs foglalási díj</span><span>✦</span></div>
   <div class="track" aria-hidden="true"><span>Légkondicionált szobák</span><span>✦</span><span>Wifi</span><span>✦</span><span>Parkolás</span><span>✦</span><span>Közvetlen foglalás</span><span>✦</span><span>Nincs foglalási díj</span><span>✦</span></div>
@@ -69,12 +72,12 @@
 <!-- Elementor: container (row, wrap) > icon box ×3 -->
 <section class="section">
   <div class="wrap">
-    <p class="kicker reveal">Miért foglaljon itt?</p>
-    <h2 class="reveal">Közvetlenül a szállásadótól</h2>
+    <h2 class="reveal">Foglaljon közvetlenül a szállásadótól</h2>
+    <p class="sub reveal">Nincs közvetítő, nincs foglalási díj: Ön és a ház gazdája egyeztet.</p>
     <div class="boxes">
-      <div class="box lift reveal"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><h3>Legjobb ár közvetlenül</h3><p>Nincs közvetítő a foglalás és Ön között.</p></div>
-      <div class="box lift reveal"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg><h3>Nincs foglalási díj</h3><p>Rejtett költségek nélkül foglalhat.</p></div>
-      <div class="box lift reveal"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><h3>Személyes kapcsolat</h3><p>Kérdés esetén a szállásadó közvetlenül válaszol.</p></div>
+      <div class="box lift reveal"><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><h3>Legjobb ár közvetlenül</h3><p>Nincs közvetítő a foglalás és Ön között.</p></div>
+      <div class="box lift reveal"><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg></span><h3>Nincs foglalási díj</h3><p>Rejtett költségek nélkül foglalhat.</p></div>
+      <div class="box lift reveal"><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><h3>Személyes kapcsolat</h3><p>Kérdés esetén a szállásadó közvetlenül válaszol.</p></div>
     </div>
   </div>
 </section>
@@ -82,23 +85,22 @@
 <!-- Elementor: container (row, wrap) > image box ×2 (tilt) -->
 <section id="szobak" class="section alt">
   <div class="wrap">
-    <p class="kicker reveal">Szobák</p>
     <h2 class="reveal">Hét szoba, <span class="draw">egy nyugodt ház</span></h2>
-    <p class="sub reveal">Párok, családok és baráti társaságok is megtalálják a nekik valót. A szobatípusokat és árakat a szállásadó adja meg.</p>
+    <p class="sub reveal">Pároknak, családoknak és baráti társaságoknak. A szobatípusokat és az árakat a szállásadó adja meg.</p>
     <div class="cards">
       <article class="card depth reveal" data-tilt>
         <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=70" alt="Világos hálószoba franciaággyal" loading="lazy" width="900" height="600">
         <div class="card-body pop">
           <h3>Légkondicionált szobák</h3>
-          <p>Kényelmes szobák klímával, hogy a nyári melegben is jól pihenjen.</p>
+          <p>Klímás szobák, hogy a nyári kánikulában is kipihenje magát.</p>
           <ul class="facts"><li>7 szoba</li><li>klíma</li><li>wifi</li></ul>
         </div>
       </article>
       <article class="card depth reveal" data-tilt>
-        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=70" alt="Világos nappali" loading="lazy" width="900" height="600">
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=70" alt="Világos, berendezett nappali" loading="lazy" width="900" height="600">
         <div class="card-body pop">
           <h3>Központi fekvés</h3>
-          <p>Balatonfüred vasútállomása kb. 800 méterre, a városi látnivalók gyalog is elérhetők.</p>
+          <p>A vasútállomás kb. 800 méterre van, a városi látnivalók gyalog is elérhetők.</p>
           <ul class="facts"><li>parkolás</li><li>kb. 0,8 km az állomás</li></ul>
         </div>
       </article>
@@ -106,29 +108,28 @@
   </div>
 </section>
 
-<!-- Elementor: container (row) > image (Ken Burns) + [heading, icon list] -->
-<section id="felszereltseg" class="section">
+<!-- Elementor: container (row) > image (Ken Burns) + [heading, text, icon list] ; background: --c-lake -->
+<section id="felszereltseg" class="section lake">
   <div class="wrap split">
     <div class="split-img reveal from-left">
       <img class="kenburns" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=75" alt="Naplemente a tó felett" loading="lazy" width="1200" height="800">
     </div>
     <div class="split-text reveal from-right">
-      <p class="kicker">Felszereltség</p>
       <h2>Kényelem a Balaton mellett</h2>
+      <p>Minden, ami egy nyári hétvégéhez vagy egy hosszabb pihenéshez kell.</p>
       <ul class="icons">
-        <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Légkondicionált szobák</li>
-        <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Wifi</li>
-        <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Parkolás</li>
-        <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Nemdohányzó közös terek</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Légkondicionált szobák</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Wifi</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Parkolás</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Nemdohányzó közös terek</li>
       </ul>
     </div>
   </div>
 </section>
 
 <!-- Elementor: container (row, wrap) > image ×3 (tilt) -->
-<section id="galeria" class="section alt">
+<section id="galeria" class="section">
   <div class="wrap">
-    <p class="kicker reveal">Galéria</p>
     <h2 class="reveal">Nézzen körül</h2>
     <p class="sub reveal">Bemutató képek: az élő oldalon az apartmanház saját fotói szerepelnek.</p>
     <div class="gallery">
@@ -140,22 +141,21 @@
 </section>
 
 <!-- Elementor: container (row) > [heading, text, star rating] + Google map -->
-<section id="elhelyezkedes" class="section">
+<section id="elhelyezkedes" class="section alt">
   <div class="wrap split">
     <div class="reveal">
-      <p class="kicker">Elhelyezkedés</p>
       <h2>Balatonfüred, Jókai Mór utca 27.</h2>
       <p>Központi helyen, a vasútállomástól kb. 800 méterre: autó nélkül is kényelmesen megközelíthető.</p>
       <div class="rating">
         <span class="big">4,6</span>
-        <div><div class="stars" aria-label="4,6 csillag">★★★★★</div><p class="sub">Google értékelés (9 vélemény alapján)</p></div>
+        <div><div class="stars" aria-label="4,6 csillag">★★★★★</div><p>Google értékelés, 9 vélemény alapján</p></div>
       </div>
     </div>
     <iframe class="map reveal" title="Füred Apartmanház térképen" src="https://www.google.com/maps?q=Balatonf%C3%BCred,+J%C3%B3kai+M%C3%B3r+u.+27&output=embed" loading="lazy"></iframe>
   </div>
 </section>
 
-<!-- Elementor: container (row) > [heading, text] + form (glass) ; background: gradient mesh -->
+<!-- Elementor: container (row) > [heading, text] + form (glass) ; background: gradient mesh (--c-dark) -->
 <section id="foglalas" class="section book mesh-bg grain">
   <div class="wrap split">
     <div class="reveal">
@@ -187,8 +187,7 @@
 <!-- Elementor: container > heading + accordion -->
 <section id="gyik" class="section alt">
   <div class="wrap narrow">
-    <p class="kicker reveal">Házirend</p>
-    <h2 class="reveal">Gyakori kérdések</h2>
+    <h2 class="reveal">Házirend és gyakori kérdések</h2>
     <div class="faq reveal">
       <details><summary>Mikor lehet érkezni és távozni?</summary><p>Érkezés 15:00 és 24:00 között, távozás 10:00-ig.</p></details>
       <details><summary>Hozhatok háziállatot?</summary><p>Háziállat nem vihető.</p></details>
@@ -199,12 +198,16 @@
   </div>
 </section>
 
-<!-- Elementor: container > heading + text (EN) -->
-<section id="english" class="section">
+<!-- Elementor: container > heading + text (EN) + button ; background: --c-accent -->
+<section id="english" class="section yellow">
   <div class="wrap narrow reveal">
-    <p class="kicker">English</p>
-    <h2>Apartment house in Balatonfüred</h2>
-    <p>Seven air-conditioned rooms with Wi-Fi and parking on Jókai Mór Street, about 800 m from Balatonfüred railway station. Check-in 15:00–24:00, check-out by 10:00. No pets; children aged 5 and over are welcome. Book directly with the host, with no booking fees: call <a href="tel:+36704245559">+36 70 424 5559</a> or <a href="#foglalas">send a request</a>.</p>
+    <p class="kicker" lang="en">English</p>
+    <h2 lang="en">Apartment house in Balatonfüred</h2>
+    <p lang="en">Seven air-conditioned rooms with Wi-Fi and parking on Jókai Mór Street, about 800 m from Balatonfüred railway station. Check-in 15:00–24:00, check-out by 10:00. No pets; children aged 5 and over are welcome. Book directly with the host, with no booking fees.</p>
+    <div class="hero-btns">
+      <a class="btn btn-dark" href="tel:+36704245559" lang="en">Call +36 70 424 5559</a>
+      <a class="btn btn-ghost" href="#foglalas" lang="en">Send a booking request</a>
+    </div>
   </div>
 </section>
 </main>
@@ -217,7 +220,7 @@
       <div><h3>Oldalak</h3><p><a href="#szobak">Szobák</a></p><p><a href="#galeria">Galéria</a></p><p><a href="#foglalas">Foglalás</a></p></div>
       <div><h3>Kapcsolat</h3><p>8230 Balatonfüred, Jókai Mór u. 27.</p><p><a href="tel:+36704245559">06 70 424 5559</a></p></div>
     </div>
-    <p class="copy">© <span id="year">2026</span> Füred Apartmanház · Készítette: Webster</p>
+    <p class="copy">© <span id="year">2026</span> Füred Apartmanház. Készítette: Webster</p>
   </div>
 </footer>
 <script src="main.js"></script>
