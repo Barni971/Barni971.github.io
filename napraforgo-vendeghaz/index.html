@@ -11,7 +11,7 @@
 <meta property="og:description" content="Csendes apartman külön bejárattal a központ közelében. Közvetlen foglalás.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="wow.css">
 <script type="application/ld+json">
@@ -22,15 +22,15 @@
 <div class="wow-progress" aria-hidden="true"></div>
 <div class="demo-bar">Bemutató oldal – a Webster készítette, nem a(z) Napraforgó Vendégház hivatalos oldala.</div>
 
-<!-- Elementor: container (row) > heading(logo) + nav menu + button -->
+<!-- Elementor: container (row) > icon + heading(logo) + nav menu + button ; background: dark -->
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="#top">Napraforgó <em>Vendégház</em></a>
+    <a class="logo" href="#top"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Napraforgó Vendégház</a>
     <nav class="nav" id="nav">
       <a href="#apartman">Apartman</a>
       <a href="#galeria">Galéria</a>
       <a href="#elhelyezkedes">Elhelyezkedés</a>
-      <a href="#foglalas">Foglalás</a>
+      <a href="#gyik">Tudnivalók</a>
       <span class="lang"><a class="on" href="#top">HU</a> / <a href="#english">EN</a></span>
     </nav>
     <a class="btn btn-accent" href="#foglalas" data-magnetic>Foglalás</a>
@@ -39,19 +39,20 @@
 </header>
 
 <main id="top">
-<!-- Elementor: container (row, wrap) > [heading, text, button ×2, icon list] + HTML widget (3D) ; background: gradient mesh + grain -->
-<section class="hero mesh-bg grain">
+<!-- Elementor: container (row, wrap) > [heading, text, button ×2, icon list] + HTML widget (3D) ; background: image (Ken Burns) + navy gradient overlay -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><img class="kenburns" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1800&q=75" alt="Tó naplementében, hegyekkel a háttérben" width="1800" height="1200"></div>
   <div class="wrap hero-row">
     <div class="hero-text">
-      <p class="kicker reveal">Vendégház · Balatonfüred</p>
-      <h1 class="reveal">Vendégház <span class="text-gradient">Balatonfüreden</span>,<br>csendben, a központ mellett</h1>
+      <p class="kicker reveal">Balatonfüred, Pacsirta utca 16.</p>
+      <h1 class="reveal">Vendégház Balatonfüreden,<br>csendben, a központ mellett</h1>
       <p class="lead reveal">Ízlésesen berendezett emeleti apartman saját bejárattal. Foglaljon közvetlenül a szállásadónál, foglalási díj nélkül.</p>
       <div class="hero-btns reveal">
         <a class="btn btn-accent pulse" href="#foglalas" data-magnetic>Szabad időpontok / Foglalás</a>
         <a class="btn btn-ghost" href="tel:+36203725391">Hívjon: 06 20 372 5391</a>
       </div>
       <ul class="hero-trust reveal">
-        <li><b data-count="5,0">5,0</b> Google értékelés</li>
+        <li><b data-count="5,0">5,0</b> Google értékelés (2 vélemény)</li>
         <li><b data-count="0" data-suffix=" Ft">0 Ft</b> foglalási díj</li>
       </ul>
     </div>
@@ -59,26 +60,34 @@
   </div>
 </section>
 
-<!-- Elementor: container (row) > marquee (HTML widget) -->
+<!-- Elementor: container (row) > marquee (HTML widget) ; background: accent -->
 <div class="marquee band" aria-label="Előnyök">
   <div class="track"><span>Saját bejárat</span><span>✦</span><span>Csendes utca</span><span>✦</span><span>Közel a központhoz</span><span>✦</span><span>Közvetlen foglalás</span><span>✦</span><span>Nincs foglalási díj</span><span>✦</span></div>
   <div class="track" aria-hidden="true"><span>Saját bejárat</span><span>✦</span><span>Csendes utca</span><span>✦</span><span>Közel a központhoz</span><span>✦</span><span>Közvetlen foglalás</span><span>✦</span><span>Nincs foglalási díj</span><span>✦</span></div>
 </div>
 
-<!-- Elementor: container (row, wrap) > icon box ×3 -->
+<!-- Elementor: container (row, wrap) > image box ×3 (tilt) -->
 <section class="section">
   <div class="wrap">
-    <p class="kicker reveal">Miért foglaljon itt?</p>
-    <h2 class="reveal">Közvetlenül a szállásadótól</h2>
-    <div class="boxes">
-      <div class="box lift reveal"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><h3>Legjobb ár közvetlenül</h3><p>Nincs közvetítő a foglalás és Ön között.</p></div>
-      <div class="box lift reveal"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg><h3>Nincs foglalási díj</h3><p>Rejtett költségek nélkül foglalhat.</p></div>
-      <div class="box lift reveal"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><h3>Személyes kapcsolat</h3><p>Kérdés esetén a szállásadó közvetlenül válaszol.</p></div>
+    <h2 class="reveal">Foglaljon <span class="draw">közvetlenül a szállásadótól</span></h2>
+    <div class="cards">
+      <div class="card depth lift reveal" data-tilt="4">
+        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=900&q=75&auto=format&fit=crop" alt="Hangulatos vendégház kívülről" loading="lazy" width="900" height="600">
+        <div class="card-body pop"><h3>Legjobb ár közvetlenül</h3><p>Nincs közvetítő a foglalás és Ön között.</p></div>
+      </div>
+      <div class="card depth lift reveal" data-tilt="4">
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=70" alt="Világos nappali étkezővel" loading="lazy" width="900" height="600">
+        <div class="card-body pop"><h3>Nincs foglalási díj</h3><p>Rejtett költségek nélkül foglalhat.</p></div>
+      </div>
+      <div class="card depth lift reveal" data-tilt="4">
+        <img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=900&q=70" alt="Napraforgómező nyári napsütésben" loading="lazy" width="900" height="600">
+        <div class="card-body pop"><h3>Személyes kapcsolat</h3><p>Kérdés esetén a szállásadó közvetlenül válaszol.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (row) > image (Ken Burns) + [heading, text, icon list] -->
+<!-- Elementor: container (row) > image (Ken Burns) + [heading, text, icon list] ; background: light lake blue -->
 <section id="apartman" class="section alt">
   <div class="wrap split">
     <div class="split-img reveal from-left">
@@ -86,52 +95,58 @@
     </div>
     <div class="split-text reveal from-right">
       <p class="kicker">Az apartman</p>
-      <h2>Emeleti apartman <span class="draw">saját bejárattal</span></h2>
+      <h2>Emeleti apartman saját bejárattal</h2>
       <p>Ízlésesen berendezett, emeleti apartman külön bejárattal, csendes utcában, mégis közel Balatonfüred központjához. Ideális kisebb társaságnak, költséghatékony balatoni pihenéshez.</p>
       <ul class="icons">
-        <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Külön bejárat</li>
-        <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Csendes környék</li>
-        <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Közel a városközponthoz</li>
+        <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Külön bejárat</li>
+        <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Csendes környék</li>
+        <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17l9-10"/></svg>Közel a városközponthoz</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > image ×3 (tilt) -->
+<!-- Elementor: container (row, wrap) > [counter + star rating + text] + button ; background: lake blue -->
+<section class="section lake rating-band">
+  <div class="wrap">
+    <div class="rating reveal">
+      <b class="big" data-count="5,0">5,0</b>
+      <div><div class="stars" aria-label="5 csillag">★★★★★</div><p>Google értékelés, 2 vendég véleménye alapján</p></div>
+    </div>
+    <a class="btn btn-accent reveal" href="#foglalas" data-magnetic>Ajánlatot kérek</a>
+  </div>
+</section>
+
+<!-- Elementor: container (row, wrap) > image gallery ×4 (tilt) -->
 <section id="galeria" class="section">
   <div class="wrap">
-    <p class="kicker reveal">Galéria</p>
     <h2 class="reveal">Nézzen körül</h2>
     <p class="sub reveal">Bemutató képek: az élő oldalon a vendégház saját fotói szerepelnek.</p>
     <div class="gallery">
+      <img class="reveal zoom depth" data-tilt="5" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=70" alt="Hálószoba franciaággyal" loading="lazy" width="900" height="600">
       <img class="reveal zoom depth" data-tilt="5" src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=70" alt="Nappali étkezővel" loading="lazy" width="900" height="600">
       <img class="reveal zoom depth" data-tilt="5" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=70" alt="Naplemente a tó felett" loading="lazy" width="900" height="600">
-      <img class="reveal zoom depth" data-tilt="5" src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=900&q=75&auto=format&fit=crop" alt="Hangulatos ház kívülről" loading="lazy" width="900" height="600">
+      <img class="reveal zoom depth" data-tilt="5" src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=900&q=70" alt="Napraforgók a nyári napfényben" loading="lazy" width="900" height="600">
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (row) > [heading, text, star rating] + Google map -->
-<section id="elhelyezkedes" class="section alt">
+<!-- Elementor: container (row) > [heading, text] + Google map ; background: light lake blue -->
+<section id="elhelyezkedes" class="section alt place">
   <div class="wrap split">
     <div class="reveal">
-      <p class="kicker">Elhelyezkedés</p>
       <h2>Balatonfüred, Pacsirta utca 16.</h2>
       <p>Csendes lakóutca, ahonnan a városközpont, a Tagore sétány és a strandok könnyen elérhetők.</p>
-      <div class="rating">
-        <span class="big">5,0</span>
-        <div><div class="stars" aria-label="5 csillag">★★★★★</div><p class="sub">Google értékelés</p></div>
-      </div>
+      <a class="btn btn-dark" href="https://www.google.com/maps?q=Balatonf%C3%BCred,+Pacsirta+u.+16">Útvonal a Google Térképen</a>
     </div>
     <iframe class="map reveal" title="Napraforgó Vendégház térképen" src="https://www.google.com/maps?q=Balatonf%C3%BCred,+Pacsirta+u.+16&output=embed" loading="lazy"></iframe>
   </div>
 </section>
 
-<!-- Elementor: container (row) > [heading, text] + form (glass) ; background: gradient mesh -->
+<!-- Elementor: container (row) > [heading, text] + form (glass) ; background: navy gradient mesh -->
 <section id="foglalas" class="section book mesh-bg grain">
   <div class="wrap split">
     <div class="reveal">
-      <p class="kicker">Foglalás</p>
       <h2>Kérjen ajánlatot közvetlenül</h2>
       <p>A foglalási kérés a szállásadóhoz érkezik. Telefonon is foglalhat: <a href="tel:+36203725391">06 20 372 5391</a>.</p>
       <p class="note">Elérhetőség: naptár Booking/Airbnb/Szallas.hu naptárral szinkronban (beállítás után).</p>
@@ -159,7 +174,6 @@
 <!-- Elementor: container > heading + accordion -->
 <section id="gyik" class="section">
   <div class="wrap narrow">
-    <p class="kicker reveal">Tudnivalók</p>
     <h2 class="reveal">Gyakori kérdések</h2>
     <div class="faq reveal">
       <details><summary>Hol található a vendégház?</summary><p>Balatonfüreden, a Pacsirta utca 16. alatt, csendes utcában, a központ közelében.</p></details>
@@ -170,10 +184,23 @@
   </div>
 </section>
 
+<!-- Elementor: container (row, wrap) > [heading, text] + button ×2 ; background: accent -->
+<section class="cta-band">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Nyaraljon a Balaton partján</h2>
+      <p>Hívja a szállásadót, vagy küldjön foglalási kérést egy perc alatt.</p>
+    </div>
+    <div class="cta-btns reveal">
+      <a class="btn btn-dark" href="tel:+36203725391">Hívás: 06 20 372 5391</a>
+      <a class="btn btn-dark" href="#foglalas">Foglalási kérés</a>
+    </div>
+  </div>
+</section>
+
 <!-- Elementor: container > heading + text (EN) -->
-<section id="english" class="section alt">
+<section id="english" class="section alt english">
   <div class="wrap narrow reveal">
-    <p class="kicker">English</p>
     <h2>Guest house in Balatonfüred</h2>
     <p>A tastefully furnished first-floor apartment with its own entrance, on a quiet street close to the centre of Balatonfüred. Book directly with the host, with no booking fees: call <a href="tel:+36203725391">+36 20 372 5391</a> or <a href="#foglalas">send a request</a>.</p>
   </div>
@@ -188,7 +215,7 @@
       <div><h3>Oldalak</h3><p><a href="#apartman">Apartman</a></p><p><a href="#galeria">Galéria</a></p><p><a href="#foglalas">Foglalás</a></p></div>
       <div><h3>Kapcsolat</h3><p>8230 Balatonfüred, Pacsirta u. 16.</p><p><a href="tel:+36203725391">06 20 372 5391</a></p></div>
     </div>
-    <p class="copy">© <span id="year">2026</span> Napraforgó Vendégház · Készítette: Webster</p>
+    <p class="copy">© <span id="year">2026</span> Napraforgó Vendégház. Készítette: Webster</p>
   </div>
 </footer>
 <script src="main.js"></script>
