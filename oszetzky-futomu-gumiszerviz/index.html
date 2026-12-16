@@ -11,17 +11,19 @@
 <meta property="og:description" content="Tradicionális budai szakszerviz 1979 óta, családi tulajdonban.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="wow.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutoRepair","name":"Oszetzky Futómű- Gumiszervíz","telephone":"+3613567000","foundingDate":"1979","address":{"@type":"PostalAddress","streetAddress":"Agárdi u. 12/c","postalCode":"1126","addressLocality":"Budapest","addressCountry":"HU"},"openingHours":"Mo-Fr 08:00-17:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"150"}}
 </script>
 </head>
 <body>
+<div class="wow-progress"></div>
 <div class="demo-bar">Bemutató oldal – a Webster készítette, nem a(z) Oszetzky Futómű- Gumiszervíz hivatalos oldala.</div>
 
 <!-- Elementor: container (row, sticky) > image + nav-menu + button -->
-<header class="header">
+<header class="header site-header">
   <div class="wrap">
     <a class="brand" href="#top"><img src="https://oszetzky.hu/img/logo.svg" alt="Oszetzky Futómű- Gumiszervíz logó" width="140" height="44"></a>
     <nav class="nav" id="nav" aria-label="Fő menü">
@@ -30,31 +32,36 @@
       <a href="#gyik">TPMS, GYIK</a>
       <a href="#kapcsolat">Kapcsolat</a>
     </nav>
-    <a class="btn btn-primary btn-small" href="https://oszetzky-futomu-gumiszerviz.salonic.hu">Online időpont</a>
+    <a class="btn btn-dark btn-small" href="tel:+3613567000">Hívjon: 06 1 356 7000</a>
     <button class="menu-btn" aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   </div>
 </header>
 
 <main id="top">
-<!-- Elementor: container (column, background image + overlay) > heading + text + button ×2 + icon-list -->
-<section class="hero" style="background-image:url('https://oszetzky.hu/img/beissbarth.jpg')">
+<!-- Elementor: container (row, wrap, background image + navy overlay) > container (heading + text + button ×2 + text) + HTML widget (3D) -->
+<section class="hero grain">
+  <img class="hero-photo kenburns" src="https://oszetzky.hu/img/beissbarth.jpg" alt="Lézeres BEISSBARTH futóműbeállító műszer a szervizben" width="1800" height="1000">
+  <div class="hero-shade"></div>
   <div class="wrap">
-    <span class="kicker">Agárdi u. 12/c · XII. kerület · Alapítva: 1979</span>
-    <h1>Futómű- és gumiszerviz<br>Budán, 1979 óta</h1>
-    <p>Tradicionális, családi tulajdonú szakszerviz – milliméterre és szögmásodpercre pontos lézeres futóműbeállítással.</p>
-    <div class="hero-btns">
-      <a class="btn btn-primary pulse" href="https://oszetzky-futomu-gumiszerviz.salonic.hu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Online időpontfoglalás</a>
-      <a class="btn btn-ghost" href="tel:+3613567000">Hívás: 06 1 356 7000</a>
+    <div class="hero-text">
+      <span class="kicker reveal">Budapest XII., Agárdi u. 12/c</span>
+      <h1 class="reveal">Futómű- és gumiszerviz<br><span class="yellow">Budán, 1979 óta</span></h1>
+      <p class="reveal">Családi szakszerviz lézeres BEISSBARTH futóműbeállítással, gumiszereléssel és keréktárolással. Előjegyzéssel, sorban állás nélkül.</p>
+      <div class="hero-btns reveal">
+        <a class="btn btn-primary pulse" data-magnetic href="https://oszetzky-futomu-gumiszerviz.salonic.hu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Online időpontfoglalás</a>
+        <a class="btn btn-ghost" href="tel:+3613567000">Hívás: 06 1 356 7000</a>
+      </div>
+      <div class="trust-line glass reveal"><span><strong>4,7★</strong> 150 Google-értékelés alapján</span><span>Hétfő–péntek 8:00–17:00</span></div>
     </div>
-    <div class="trust-line glass"><span><strong>4,7★</strong> · 150 Google-értékelés</span><span>H–P 8:00–17:00</span></div>
+    <div class="hero-3d"><div class="hero3d" data-scene="tech" aria-hidden="true"></div></div>
   </div>
 </section>
 
 <!-- Elementor: container (marquee, HTML widget) > text -->
-<div class="marquee" aria-hidden="true"><div class="marquee-track">
-  <span>Futóműbeállítás</span><span>Futóműjavítás</span><span>Gumiszerelés</span><span>Centrírozás</span><span>Keréktárolás</span><span>TPMS</span><span>Gyorsszerviz</span>
-  <span>Futóműbeállítás</span><span>Futóműjavítás</span><span>Gumiszerelés</span><span>Centrírozás</span><span>Keréktárolás</span><span>TPMS</span><span>Gyorsszerviz</span>
-</div></div>
+<div class="marquee band" aria-hidden="true">
+  <div class="track"><span>Futóműbeállítás</span><span>Futóműjavítás</span><span>Gumiszerelés</span><span>Centrírozás</span><span>Keréktárolás</span><span>TPMS</span><span>Gyorsszerviz</span></div>
+  <div class="track"><span>Futóműbeállítás</span><span>Futóműjavítás</span><span>Gumiszerelés</span><span>Centrírozás</span><span>Keréktárolás</span><span>TPMS</span><span>Gyorsszerviz</span></div>
+</div>
 
 <!-- Elementor: container (row, wrap) > icon-box ×4 -->
 <section class="trust">
@@ -63,22 +70,21 @@
     <div class="box reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><h3>Családi szerviz 1979 óta</h3><p>Évtizedes tapasztalat futómű- és gumiszerelésben.</p></div>
     <div class="box reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div><h3>Lézeres BEISSBARTH</h3><p>Gyári értékekre, milliméterre pontos beállítás.</p></div>
     <div class="box reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></div><h3>Amerikai autók is</h3><p>Magyarországon ritkaság: számos amerikai gyártó járművét is állítjuk.</p></div>
-    <div class="box reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><h3>Előjegyzéssel, várakozás nélkül</h3><p>Egyszerre kevesebb ügyfél – maximális figyelem Önre.</p></div>
+    <div class="box reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><h3>Előjegyzéssel, várakozás nélkül</h3><p>Egyszerre kevesebb ügyfél, több figyelem az Ön autójára.</p></div>
   </div>
 </section>
 
 <!-- Elementor: container (row, wrap) > image + container (column) > heading + text + icon-list -->
 <section class="alt" id="futomu">
   <div class="wrap split">
-    <img class="reveal" src="https://oszetzky.hu/img/futo.jpg" alt="Futóműbeállítás az Oszetzky szervizben" loading="lazy" width="1200" height="800">
-    <div class="reveal">
-      <span class="kicker">Futóműszerviz</span>
-      <h2>Szögmásodpercre pontos futómű</h2>
+    <div class="photo-frame reveal from-left" data-tilt="5"><img src="https://oszetzky.hu/img/futo.jpg" alt="Futóműbeállítás az Oszetzky szervizben" loading="lazy" width="1200" height="800"></div>
+    <div class="reveal from-right">
+      <h2>Szögmásodpercre <span class="draw">pontos futómű</span></h2>
       <p class="lead">Lézerérzékelős BEISSBARTH műszerrel, számítógépes kiértékeléssel állítjuk a futóművet a gyári értékekre. Adatbázisunkat rendszeresen frissítjük a legújabb modellekkel.</p>
       <ul class="checks">
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Előzetes átvizsgálás beállítás előtt</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Kopott alkatrész cseréje rövid határidővel, kedvező áron</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Hozott alkatrész beépítése, ha megfelel az előírásoknak</li>
+        <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Előzetes átvizsgálás beállítás előtt</li>
+        <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Kopott alkatrész cseréje rövid határidővel, kedvező áron</li>
+        <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Hozott alkatrész beépítése, ha megfelel az előírásoknak</li>
       </ul>
     </div>
   </div>
@@ -87,58 +93,50 @@
 <!-- Elementor: container (column) > heading + container (row, wrap) > image-box ×4 -->
 <section id="gumi">
   <div class="wrap">
-    <div class="head reveal"><span class="kicker">Gumiszerviz</span><h2>Gumi, kerék, gyorsszerviz</h2></div>
+    <div class="head reveal"><h2>Gumi, kerék, gyorsszerviz</h2><p class="lead">Abroncs raktárról, szerelés és centrírozás, tárolás szezonon kívül, apróbb javítások egy helyen.</p></div>
     <div class="row">
-      <article class="card reveal"><img src="https://oszetzky.hu/img/p7.jpg" alt="Gumiabroncsok értékesítése" loading="lazy" width="900" height="600"><div class="card-body"><h3>Gumiabroncs értékesítés</h3><p>Matador, Kleber, Nokian, Pirelli, Michelin, Continental és más márkák raktárról; egyedi méretek akár néhány órán belül.</p></div></article>
-      <article class="card reveal"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=900&q=70" alt="Gumiszerelés és centrírozás" loading="lazy" width="900" height="600"><div class="card-body"><h3>Gumiszerelés, javítás, centrírozás</h3><p>Digitális centrírozógéppel, hajszálpontosan kiegyensúlyozva.</p></div></article>
-      <article class="card reveal"><img src="https://oszetzky.hu/img/kerektarolas.jpg" alt="Keréktárolás" loading="lazy" width="900" height="600"><div class="card-body"><h3>Keréktárolás</h3><p>Szezonon kívül nálunk pihenhetnek a kerekek.</p></div></article>
-      <article class="card reveal"><img src="https://oszetzky.hu/img/headl.jpg" alt="Fényszóróállítás" loading="lazy" width="900" height="600"><div class="card-body"><h3>Gyorsszerviz</h3><p>Fényszóróállítás, olajcsere Motul olajokkal és kisebb javítások.</p></div></article>
+      <article class="card depth lift reveal" data-tilt><img src="https://oszetzky.hu/img/p7.jpg" alt="Gumiabroncsok értékesítése" loading="lazy" width="900" height="600"><div class="card-body pop"><h3>Gumiabroncs értékesítés</h3><p>Matador, Kleber, Nokian, Pirelli, Michelin, Continental és más márkák raktárról; egyedi méretek akár néhány órán belül.</p></div></article>
+      <article class="card depth lift reveal" data-tilt><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=900&q=70" alt="Gumiszerelés és centrírozás" loading="lazy" width="900" height="600"><div class="card-body pop"><h3>Gumiszerelés, javítás, centrírozás</h3><p>Digitális centrírozógéppel, hajszálpontosan kiegyensúlyozva.</p></div></article>
+      <article class="card depth lift reveal" data-tilt><img src="https://oszetzky.hu/img/kerektarolas.jpg" alt="Keréktárolás" loading="lazy" width="900" height="600"><div class="card-body pop"><h3>Keréktárolás</h3><p>Szezonon kívül nálunk pihenhetnek a kerekek.</p></div></article>
+      <article class="card depth lift reveal" data-tilt><img src="https://oszetzky.hu/img/headl.jpg" alt="Fényszóróállítás" loading="lazy" width="900" height="600"><div class="card-body pop"><h3>Gyorsszerviz</h3><p>Fényszóróállítás, olajcsere Motul olajokkal és kisebb javítások.</p></div></article>
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap, dark) > counter ×3 -->
+<!-- Elementor: container (column, navy) > heading + text + container (row, wrap) > counter ×3 + star-rating -->
 <section class="stats">
-  <h2 class="sr-only">Számokban</h2>
-  <div class="wrap row">
-    <div class="stat reveal"><b data-count="1979">1979</b><span>óta családi kézben</span></div>
-    <div class="stat reveal"><b data-count="4.7">4,7</b><span>Google-értékelés</span></div>
-    <div class="stat reveal"><b data-count="150">150</b><span>vélemény</span></div>
-  </div>
-</section>
-
-<!-- Elementor: container (column) > heading + container (row, wrap) > icon-box ×3 -->
-<section>
   <div class="wrap">
-    <div class="head reveal"><span class="kicker">3 lépésben</span><h2>Időpontfoglalás egyszerűen</h2></div>
+    <h2 class="reveal">Amit az ügyfelek mondanak</h2>
+    <p class="lead reveal">A Google-on 150 értékelés átlaga 4,7 csillag.</p>
     <div class="row">
-      <div class="step reveal"><span class="num">01</span><h3>Foglaljon online</h3><p>Néhány kattintással, vagy hívja a 06 1 356 7000-et.</p></div>
-      <div class="step reveal"><span class="num">02</span><h3>Érkezzen időre</h3><p>Előjegyzési rendszerünk miatt nem kell sorban állnia.</p></div>
-      <div class="step reveal"><span class="num">03</span><h3>Indulhat</h3><p>Pontosan beállított futómű, biztonságos kerekek.</p></div>
+      <div class="stat reveal"><b data-count="4,7">4,7</b><div class="stars" aria-label="4,7 az 5-ből"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></div><span>Google-átlag</span></div>
+      <div class="stat reveal"><b data-count="150">150</b><span>Google-értékelés</span></div>
+      <div class="stat reveal"><b>1979</b><span>óta családi kézben</span></div>
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (column, centered) > heading + star-rating + text -->
-<section class="alt">
-  <div class="wrap rating reveal">
-    <span class="kicker">Vélemények</span>
-    <h2>Legnagyobb értékünk az elégedett ügyfél</h2>
-    <div class="big-score">4,7</div>
-    <div class="stars" aria-label="4,7 az 5-ből"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></div>
-    <p class="lead">150 Google-értékelés alapján.</p>
+<!-- Elementor: container (column, yellow) > heading + container (row, wrap) > icon-box ×3 -->
+<section class="steps-band">
+  <div class="wrap">
+    <div class="head reveal"><h2>Időpont 3 lépésben</h2></div>
+    <div class="row">
+      <div class="step depth reveal"><span class="num">1</span><h3>Foglaljon online</h3><p>Néhány kattintással, vagy hívja a 06 1 356 7000-et.</p></div>
+      <div class="step depth reveal"><span class="num">2</span><h3>Érkezzen a megbeszélt időre</h3><p>Előjegyzési rendszerünk miatt nem kell sorban állnia.</p></div>
+      <div class="step depth reveal"><span class="num">3</span><h3>Induljon biztonságban</h3><p>Pontosan beállított futómű, kiegyensúlyozott kerekek.</p></div>
+    </div>
   </div>
 </section>
 
 <!-- Elementor: container (column) > heading + accordion -->
 <section id="gyik">
   <div class="wrap">
-    <div class="head reveal"><span class="kicker">TPMS és GYIK</span><h2>Gyakori kérdések</h2></div>
+    <div class="head reveal"><span class="kicker" style="color:var(--c-dark-2)">TPMS és GYIK</span><h2>Gyakori kérdések</h2></div>
     <div class="faq">
       <details class="reveal"><summary>Mi az a TPMS?</summary><p>Abroncsnyomás-ellenőrző rendszer, amely folyamatosan figyeli a kerekek légnyomását. Lehet direkt (szenzor az abroncsban) vagy indirekt (az ABS szenzorán keresztül).</p></details>
       <details class="reveal"><summary>Mit jelent ez nekem?</summary><p>Direkt rendszernél minden kerékcserénél fel kell programozni a szenzorokat, különben az autó hibakódot ad, és szervizmódba állhat.</p></details>
       <details class="reveal"><summary>Szerelnek direkt TPMS-es autót?</summary><p>Igen, a szükséges eszközökkel és képzett munkatársakkal.</p></details>
-      <details class="reveal"><summary>Javítják az oldalfali sérülést?</summary><p>H (210 km/h) és afeletti sebességindexű abroncsnál nem – ilyenkor cserét javaslunk, a biztonsága érdekében.</p></details>
+      <details class="reveal"><summary>Javítják az oldalfali sérülést?</summary><p>H (210 km/h) és afeletti sebességindexű abroncsnál nem, ilyenkor a biztonsága érdekében cserét javaslunk.</p></details>
       <details class="reveal"><summary>Mikor vannak nyitva?</summary><p>Hétfőtől péntekig 8 és 17 óra között.</p></details>
     </div>
   </div>
@@ -148,25 +146,26 @@
 <section class="alt" id="kapcsolat">
   <div class="wrap split">
     <div class="reveal">
-      <span class="kicker">Kapcsolat</span>
       <h2>Várjuk Budán</h2>
       <ul class="contact-list">
         <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-6.5-8-13a8 8 0 0 1 16 0c0 6.5-8 13-8 13z"/><circle cx="12" cy="9" r="3"/></svg><span>1126 Budapest, Agárdi u. 12/c</span></li>
         <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+3613567000">06 1 356 7000</a></li>
-        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>H–P: 8:00–17:00</span></li>
+        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Hétfő–péntek: 8:00–17:00</span></li>
       </ul>
-      <a class="btn btn-primary" href="https://oszetzky-futomu-gumiszerviz.salonic.hu">Online időpontfoglalás</a>
+      <a class="btn btn-dark" href="https://oszetzky-futomu-gumiszerviz.salonic.hu">Online időpontfoglalás</a>
     </div>
     <iframe class="map reveal" title="Oszetzky Futómű- Gumiszervíz térkép" src="https://www.google.com/maps?q=Budapest%2C%20Ag%C3%A1rdi%20u.%2012%2Fc%2C%201126&amp;output=embed" loading="lazy"></iframe>
   </div>
 </section>
 
-<!-- Elementor: container (column, gradient) > heading + button -->
+<!-- Elementor: container (column, background image + navy overlay) > heading + text + button -->
 <section class="cta">
+  <img class="cta-photo" src="https://oszetzky.hu/img/beissbarth.jpg" alt="Futóműállító műhely az Oszetzky szervizben" loading="lazy" width="1800" height="1000">
+  <div class="cta-shade"></div>
   <div class="wrap reveal">
     <h2>Húz a kormány? Kopik a gumi?</h2>
     <p>Foglaljon időpontot, és pontosan beállítjuk.</p>
-    <a class="btn" href="https://oszetzky-futomu-gumiszerviz.salonic.hu">Időpontot foglalok</a>
+    <a class="btn btn-primary" data-magnetic href="https://oszetzky-futomu-gumiszerviz.salonic.hu">Időpontot foglalok</a>
   </div>
 </section>
 </main>
@@ -185,5 +184,7 @@
 
 <div class="callbar"><a class="btn btn-primary" href="tel:+3613567000">Hívás</a><a class="btn btn-ghost" href="https://oszetzky-futomu-gumiszerviz.salonic.hu">Időpont</a></div>
 <script src="main.js"></script>
+<script src="wow.js"></script>
+<script type="module" src="hero3d.js"></script>
 </body>
 </html>
