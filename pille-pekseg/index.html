@@ -11,17 +11,19 @@
 <meta property="og:description" content="Helyben sütött pékáru, reggeli és kávé a Péceli úton, hétköznap 6-tól 19-ig.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,900&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="wow.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Bakery","name":"Pille Pékség","telephone":"+36301636936","address":{"@type":"PostalAddress","streetAddress":"Péceli út 220","postalCode":"1171","addressLocality":"Budapest","addressCountry":"HU"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"130"}}
+{"@context":"https://schema.org","@type":"Bakery","name":"Pille Pékség","telephone":"+36301636936","address":{"@type":"PostalAddress","streetAddress":"Péceli út 220","postalCode":"1171","addressLocality":"Budapest","addressCountry":"HU"},"openingHours":"Mo-Fr 06:00-19:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"130"}}
 </script>
 </head>
 <body>
+<div class="wow-progress"></div>
 <div class="demo-bar">Bemutató oldal – a Webster készítette, nem a(z) Pille Pékség hivatalos oldala.</div>
 
 <!-- Elementor: container (row) > heading(logo) + nav + button -->
-<header class="header">
+<header class="header site-header">
   <div class="wrap">
     <a class="logo" href="#top">Pille <span>Pékség</span></a>
     <nav class="nav" id="nav">
@@ -31,58 +33,67 @@
       <a href="#kapcsolat">Kapcsolat</a>
     </nav>
     <a class="btn btn-primary btn-sm" href="tel:+36301636936"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Hívjon minket</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Menü megnyitása"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü megnyitása" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   </div>
 </header>
 
 <main id="top">
-<!-- Elementor: container (column, background image) > heading + text + button ×2 + text -->
-<section class="hero">
-  <img class="hero-img" src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=1800&q=75" alt="Frissen sült kenyerek egymás mellett">
+<!-- Elementor: container (row, wrap, background image + overlay) > container (column) > heading + text + button ×2 + text | html(3D) -->
+<section class="hero grain">
+  <img class="hero-img kenburns" src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=1800&q=75" alt="Frissen sült kenyerek egymás mellett">
   <div class="wrap">
-    <span class="kicker">Pékség · Rákoscsaba, XVII. kerület</span>
-    <h1>Helyben sütött pékáru<br>a Péceli úton</h1>
-    <p class="lead">Friss pékáru, reggeli és egy jó Danesi kávé – hétköznap reggel 6-tól, a rákoscsabai vasútállomás közelében.</p>
-    <div class="hero-btns">
-      <a class="btn btn-primary pulse" href="tel:+36301636936">Hívás: 06 30 163 6936</a>
-      <a class="btn btn-ghost" href="#kinalat">Mit sütünk?</a>
+    <div class="hero-txt">
+      <span class="kicker reveal">Pékség Rákoscsabán, a XVII. kerületben</span>
+      <h1 class="reveal">Helyben sütött pékáru<br><em>a Péceli úton</em></h1>
+      <p class="lead reveal">Friss pékáru, reggeli és egy jó Danesi kávé – hétköznap reggel 6-tól, a rákoscsabai vasútállomás közelében.</p>
+      <div class="hero-btns reveal">
+        <a class="btn btn-gold pulse" data-magnetic href="tel:+36301636936">Hívás: 06 30 163 6936</a>
+        <a class="btn btn-ghost" href="#kinalat">Mit sütünk?</a>
+      </div>
+      <div class="trust-line reveal"><span class="stars" aria-hidden="true">★★★★★</span> 4,8 a Google-on, 130 értékelés alapján</div>
     </div>
-    <div class="trust-line"><span class="stars">★★★★★</span> 4,8 · 130 Google-értékelés</div>
+    <div class="hero-3d"><div class="hero3d" data-scene="shapes" aria-hidden="true"></div></div>
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > icon-box ×4 -->
-<section class="trust">
-  <div class="wrap">
-    <div class="row reveal">
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3c3 3 5 5 5 9a5 5 0 0 1-10 0c0-4 2-6 5-9z"/></svg><div><p class="ib-t">Helyben sütve</p><p>Frissen, a saját sütőnkből</p></div></div>
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/></svg><div><p class="ib-t">Danesi kávé</p><p>Helyben vagy elvitelre</p></div></div>
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><p class="ib-t">Kártyás fizetés</p><p>Bankkártya és telefon is</p></div></div>
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 17h14M6 17V9l3-4h6l3 4v8"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></svg><div><p class="ib-t">Ingyenes parkolás</p><p>Kényelmesen megállhat</p></div></div>
-    </div>
+<!-- Elementor: container (full width, accent background) > html (marquee of icon + text) -->
+<div class="band marquee" aria-label="Röviden rólunk">
+  <div class="track">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 3c3 3 5 5 5 9a5 5 0 0 1-10 0c0-4 2-6 5-9z"/></svg>Helyben sütve</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/></svg>Danesi kávé</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Kártyával is fizethet</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 17h14M6 17V9l3-4h6l3 4v8"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></svg>Ingyenes parkolás</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hétköznap 6:00–19:00</span>
   </div>
-</section>
+  <div class="track" aria-hidden="true">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 3c3 3 5 5 5 9a5 5 0 0 1-10 0c0-4 2-6 5-9z"/></svg>Helyben sütve</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/></svg>Danesi kávé</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Kártyával is fizethet</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 17h14M6 17V9l3-4h6l3 4v8"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></svg>Ingyenes parkolás</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hétköznap 6:00–19:00</span>
+  </div>
+</div>
 
 <!-- Elementor: container (column) > heading + container (row, wrap) > image-box ×3 -->
 <section id="kinalat">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="kicker">Kínálat</span><h2>Reggeltől estig friss</h2></div>
+    <div class="sec-head reveal"><h2>Reggeltől estig <span class="draw">friss</span></h2><p>Kenyér és péksütemény a saját sütőnkből, mellé kávé – nyáron fagyi is.</p></div>
     <div class="row">
-      <div class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="Frissen sült kenyerek a pulton"><div class="card-body"><h3>Friss pékáru</h3><p>Kenyér, kifli, péksütemények – mind helyben sütve.</p></div></div>
-      <div class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="Egy csésze kávé a pulton"><div class="card-body"><h3>Reggeli és kávé</h3><p>Danesi kávé és reggeli helyben fogyasztva vagy elvitelre.</p></div></div>
-      <div class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=70" alt="Fagylalt tölcsérben"><div class="card-body"><h3>Fagyi nyáron</h3><p>A melegebb hónapokban ICE'N'GO fagylalttal is várjuk.</p></div></div>
+      <div class="card depth lift reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="Frissen sült kenyerek a pulton"><div class="card-body pop"><h3>Friss pékáru</h3><p>Kenyér, kifli, péksütemények – mind helyben sütve, minden hétköznap reggel.</p></div></div>
+      <div class="card depth lift reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="Egy csésze kávé a pulton"><div class="card-body pop"><h3>Reggeli és kávé</h3><p>Danesi kávé és reggeli helyben fogyasztva vagy elvitelre, munkába menet.</p></div></div>
+      <div class="card depth lift reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=70" alt="Fagylalt tölcsérben"><div class="card-body pop"><h3>Fagyi nyáron</h3><p>A melegebb hónapokban ICE'N'GO fagylalttal is várjuk.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > image + container (column) > heading + text + icon-list -->
-<section id="rolunk" class="alt">
+<!-- Elementor: container (row, wrap, dark background) > image + container (column) > heading + text + icon-list -->
+<section id="rolunk" class="dark">
   <div class="wrap about">
-    <div class="about-img reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=70" alt="Vajas croissant-ok egy tálcán"></div>
-    <div class="about-txt reveal">
-      <span class="kicker">Helyi pékség</span>
-      <h2>Kis pékség, nagy szeretettel</h2>
-      <p>A Pille Pékség a Péceli úton, a rákoscsabai vasútállomástól pár perc sétára várja a vásárlókat. A Google-on 130 értékelés alapján 4,8 csillagot kapott.</p>
+    <div class="about-img reveal from-left" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=70" alt="Vajas croissant-ok egy tálcán"></div>
+    <div class="about-txt reveal from-right">
+      <span class="kicker">A szomszéd pékség</span>
+      <h2>Reggel kenyér, délután kifli – pár percre a vasúttól</h2>
+      <p>A Pille Pékség a Péceli úton, a rákoscsabai vasútállomástól pár perc sétára várja a vásárlókat. Munka előtt egy kávé és péksütemény, hazafelé friss kenyér a vacsorához.</p>
       <ul class="ilist">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Hétfőtől péntekig 6:00–19:00</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Helyben fogyasztás és elvitel</li>
@@ -92,13 +103,13 @@
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > counter ×2 -->
-<section>
+<!-- Elementor: container (column, accent background) > heading + container (row, wrap) > counter ×2 -->
+<section class="numbers">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="kicker">Vásárlóink szerint</span><h2>Amit a Google-on olvasni</h2></div>
-    <div class="counters reveal">
-      <div class="counter"><div class="num" data-count="4.8" data-dec="1">4,8</div><p>átlagos Google-értékelés</p></div>
-      <div class="counter"><div class="num" data-count="130">130</div><p>Google-vélemény</p></div>
+    <div class="sec-head reveal"><h2>A Google-on ezt mondják rólunk</h2></div>
+    <div class="counters">
+      <div class="counter reveal zoom"><div class="num"><b data-count="4,8">4,8</b><small>★</small></div><p>átlagos Google-értékelés</p></div>
+      <div class="counter reveal zoom"><div class="num"><b data-count="130">130</b></div><p>Google-vélemény</p></div>
     </div>
   </div>
 </section>
@@ -106,7 +117,7 @@
 <!-- Elementor: container (column) > heading + accordion -->
 <section id="gyik" class="alt">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="kicker">Gyakori kérdések</span><h2>Mielőtt beugrik</h2></div>
+    <div class="sec-head reveal"><h2>Mielőtt beugrik</h2></div>
     <div class="reveal">
       <details><summary>Mikor vannak nyitva?</summary><p>Hétfőtől péntekig 6:00–19:00. Szombaton és vasárnap zárva.</p></details>
       <details><summary>Lehet kártyával fizetni?</summary><p>Igen, bankkártyával és telefonnal (NFC) is.</p></details>
@@ -120,7 +131,6 @@
 <section id="kapcsolat">
   <div class="wrap contact">
     <div class="contact-info reveal">
-      <span class="kicker">Kapcsolat</span>
       <h2>Várjuk a Péceli úton</h2>
       <p><strong>Cím:</strong> 1171 Budapest, Péceli út 220.</p>
       <p><strong>Telefon:</strong> <a href="tel:+36301636936">06 30 163 6936</a></p>
@@ -135,12 +145,12 @@
   </div>
 </section>
 
-<!-- Elementor: container (column) > heading + text + button -->
+<!-- Elementor: container (column, gold background) > heading + text + button -->
 <section class="cta">
   <div class="wrap reveal">
     <h2>Friss kenyér holnap reggelre?</h2>
     <p>Hétköznap 6-tól sütünk – ugorjon be, vagy hívjon előre.</p>
-    <a class="btn btn-primary pulse" href="tel:+36301636936">06 30 163 6936</a>
+    <a class="btn btn-dark" data-magnetic href="tel:+36301636936">06 30 163 6936</a>
   </div>
 </section>
 </main>
@@ -157,5 +167,7 @@
   </div>
 </footer>
 <script src="main.js"></script>
+<script src="wow.js"></script>
+<script type="module" src="hero3d.js"></script>
 </body>
 </html>
