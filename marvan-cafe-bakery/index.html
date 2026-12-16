@@ -11,17 +11,19 @@
 <meta property="og:description" content="Kakaós csiga, reggeli, szendvicsek és kávé a Szugló utcában.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="wow.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Bakery","name":"MARVAN Café & Bakery","telephone":"+36709783795","address":{"@type":"PostalAddress","streetAddress":"Szugló u. 125/G","postalCode":"1141","addressLocality":"Budapest","addressCountry":"HU"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"191"}}
 </script>
 </head>
 <body>
+<div class="wow-progress"></div>
 <div class="demo-bar">Bemutató oldal – a Webster készítette, nem a(z) MARVAN Café &amp; Bakery hivatalos oldala.</div>
 
-<!-- Elementor: container (row) > heading(logo) + nav + button -->
-<header class="header">
+<!-- Elementor: container (row) > heading(logo) + nav + button ; background: --c-dark, sticky -->
+<header class="header site-header">
   <div class="wrap">
     <a class="logo" href="#top">MARVAN <span>Café &amp; Bakery</span></a>
     <nav class="nav" id="nav">
@@ -31,58 +33,54 @@
       <a href="#kapcsolat">Kapcsolat</a>
     </nav>
     <a class="btn btn-primary btn-sm" href="tel:+36709783795"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Hívjon minket</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Menü megnyitása"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü megnyitása" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   </div>
 </header>
 
 <main id="top">
-<!-- Elementor: container (column, background image) > heading + text + button ×2 + text -->
-<section class="hero">
-  <img class="hero-img" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1800&q=75" alt="Friss croissant-ok és péksütemények">
-  <div class="wrap">
-    <span class="kicker">Kávézó és pékség · Zugló</span>
-    <h1>Kakaós csiga és kávé<br>a Szugló utcában</h1>
-    <p class="lead">Reggeli, szendvicsek, friss pékáru és kávé – helyben, a teraszon vagy elvitelre.</p>
-    <div class="hero-btns">
-      <a class="btn btn-primary pulse" href="tel:+36709783795">Hívás: 06 70 978 3795</a>
-      <a class="btn btn-ghost" href="#kinalat">Mit kínálunk?</a>
+<!-- Elementor: container (row, wrap; background image + chocolate overlay) > container (column) > text + heading + text + button ×2 + star rating | HTML widget (3D) -->
+<section class="hero grain">
+  <div class="hero-photo"><img class="kenburns" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1800&q=75" alt="Friss croissant-ok és péksütemények a pulton"></div>
+  <div class="wrap hero-row">
+    <div class="hero-text">
+      <p class="hero-place reveal">Kávézó és pékség Zuglóban</p>
+      <h1 class="reveal">Kakaós csiga és kávé<br>a Szugló utcában</h1>
+      <p class="lead reveal">Reggeli, szendvicsek, friss pékáru és kávé – helyben, a teraszon vagy elvitelre.</p>
+      <div class="hero-btns reveal">
+        <a class="btn btn-primary pulse" href="tel:+36709783795" data-magnetic>Hívás: 06 70 978 3795</a>
+        <a class="btn btn-ghost" href="#kinalat">Mit kínálunk?</a>
+      </div>
+      <div class="trust-line reveal"><span class="stars" aria-hidden="true">★★★★★</span> 4,9 csillag, 191 Google-értékelés</div>
     </div>
-    <div class="trust-line"><span class="stars">★★★★★</span> 4,9 · 191 Google-értékelés</div>
+    <div class="hero3d" data-scene="shapes" aria-hidden="true"></div>
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > icon-box ×4 -->
-<section class="trust">
-  <div class="wrap">
-    <div class="row reveal">
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M5 20V10l7-5 7 5v10"/></svg><div><p class="ib-t">Terasz</p><p>Kint is leülhet</p></div></div>
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg><div><p class="ib-t">Ingyenes Wi-Fi</p><p>Kávé mellé munka is mehet</p></div></div>
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><p class="ib-t">Kártyás fizetés</p><p>Bankkártya és telefon is</p></div></div>
-      <div class="ibox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h4l1 3v4h-5"/><circle cx="7" cy="18" r="1.5"/><circle cx="18" cy="18" r="1.5"/></svg><div><p class="ib-t">Házhozszállítás</p><p>Wolton is rendelhető</p></div></div>
-    </div>
-  </div>
-</section>
+<!-- Elementor: container (row) > marquee (HTML widget / Xpro marquee) ; background: --c-accent -->
+<div class="marquee band" aria-label="Előnyök">
+  <div class="track"><span>Terasz</span><span>✦</span><span>Ingyenes Wi-Fi</span><span>✦</span><span>Kártyás és telefonos fizetés</span><span>✦</span><span>Wolton is rendelhető</span><span>✦</span><span>Akadálymentes bejárat</span><span>✦</span></div>
+  <div class="track" aria-hidden="true"><span>Terasz</span><span>✦</span><span>Ingyenes Wi-Fi</span><span>✦</span><span>Kártyás és telefonos fizetés</span><span>✦</span><span>Wolton is rendelhető</span><span>✦</span><span>Akadálymentes bejárat</span><span>✦</span></div>
+</div>
 
-<!-- Elementor: container (column) > heading + container (row, wrap) > image-box ×3 -->
+<!-- Elementor: container (column) > heading + text + container (row, wrap) > image-box ×3 (tilt) -->
 <section id="kinalat">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="kicker">Kínálat</span><h2>Reggelitől uzsonnáig</h2></div>
+    <div class="sec-head reveal"><h2>Reggelitől <span class="draw">uzsonnáig</span></h2><p>Friss pékáru, kiadós szendvicsek és jó kávé, egy helyen.</p></div>
     <div class="row">
-      <div class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="Friss pékáru a pulton"><div class="card-body"><h3>Péksütemények</h3><p>Friss pékáru – a vendégek kedvence a kakaós csiga.</p></div></div>
-      <div class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=70" alt="Szendvics friss zöldségekkel"><div class="card-body"><h3>Reggeli és szendvicsek</h3><p>Sonkás, sajtos és húsos szendvicsek, kiadós reggelik.</p></div></div>
-      <div class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="Egy csésze kávé a pulton"><div class="card-body"><h3>Kávé és tea</h3><p>Kávé, tea és üdítők helyben vagy elvitelre.</p></div></div>
+      <article class="card depth lift reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="Friss pékáru a pulton"><div class="card-body pop"><span class="card-tag">A vendégek kedvence</span><h3>Péksütemények</h3><p>Friss pékáru minden reggel, az első helyen a kakaós csiga.</p></div></article>
+      <article class="card depth lift reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=70" alt="Szendvics friss zöldségekkel"><div class="card-body pop"><span class="card-tag">Reggeli</span><h3>Reggeli és szendvicsek</h3><p>Sonkás, sajtos és húsos szendvicsek, kiadós reggelik.</p></div></article>
+      <article class="card depth lift reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="Egy csésze kávé a pulton"><div class="card-body pop"><span class="card-tag">Helyben vagy elvitelre</span><h3>Kávé és tea</h3><p>Kávé, tea és üdítők – leülhet vagy viheti magával.</p></div></article>
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > image + container (column) > heading + text + icon-list -->
-<section id="rolunk" class="alt">
+<!-- Elementor: container (row, wrap; background --c-dark) > image + container (column) > heading + text + icon-list -->
+<section id="rolunk" class="dark">
   <div class="wrap about">
-    <div class="about-img reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1200&q=70" alt="Hangulatos kávézó pultja"></div>
-    <div class="about-txt reveal">
-      <span class="kicker">Rólunk</span>
-      <h2>Zugló egyik legjobbra értékelt kávézója</h2>
-      <p>A MARVAN Café &amp; Bakery a Szugló utcában várja a vendégeket. A Google-on 191 értékelés alapján 4,9 csillagot kapott.</p>
+    <div class="about-img depth reveal from-left"><img loading="lazy" src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1200&q=70" alt="Hangulatos kávézó pultja"></div>
+    <div class="about-txt reveal from-right">
+      <h2>A szomszédság kávézója a Szugló utcában</h2>
+      <p>A MARVAN Café &amp; Bakery reggeltől várja a zuglóiakat: egy gyors kávéra munka előtt, egy nyugodt reggelire vagy egy kakaós csigára délután.</p>
       <ul class="ilist">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Helyben, teraszon vagy elvitelre</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Akadálymentes bejárat</li>
@@ -92,21 +90,21 @@
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > counter ×2 -->
-<section>
+<!-- Elementor: container (row, wrap; background --c-accent) > heading + counter ×2 -->
+<section class="rating">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="kicker">Vendégeink szerint</span><h2>Amit a Google-on olvasni</h2></div>
-    <div class="counters reveal">
-      <div class="counter"><div class="num" data-count="4.9" data-dec="1">4,9</div><p>átlagos Google-értékelés</p></div>
-      <div class="counter"><div class="num" data-count="191">191</div><p>Google-vélemény</p></div>
+    <h2 class="reveal">Ezt adták a vendégek a Google-on</h2>
+    <div class="nums reveal">
+      <div class="num-box"><b data-count="4,9">4,9</b><span>csillag az 5-ből</span></div>
+      <div class="num-box"><b data-count="191">191</b><span>Google-értékelés</span></div>
     </div>
   </div>
 </section>
 
-<!-- Elementor: container (column) > heading + accordion -->
+<!-- Elementor: container (column; background --c-bg-alt) > heading + accordion -->
 <section id="gyik" class="alt">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="kicker">Gyakori kérdések</span><h2>Mielőtt benéz</h2></div>
+  <div class="wrap faq">
+    <div class="sec-head reveal"><h2>Mielőtt benéz</h2></div>
     <div class="reveal">
       <details><summary>Mikor vannak nyitva?</summary><p>Hétfőtől péntekig 7:30–18:00, szombaton 8:00–15:00, vasárnap zárva.</p></details>
       <details><summary>Lehet rendelni házhoz?</summary><p>Igen, a Wolton keresztül.</p></details>
@@ -116,11 +114,10 @@
   </div>
 </section>
 
-<!-- Elementor: container (row, wrap) > container (column) > heading + icon-list + button | google-map -->
+<!-- Elementor: container (row, wrap) > container (column) > heading + text + icon-list + button | google-map -->
 <section id="kapcsolat">
   <div class="wrap contact">
     <div class="contact-info reveal">
-      <span class="kicker">Kapcsolat</span>
       <h2>Várjuk a Szugló utcában</h2>
       <p><strong>Cím:</strong> 1141 Budapest, Szugló u. 125/G</p>
       <p><strong>Telefon:</strong> <a href="tel:+36709783795">06 70 978 3795</a></p>
@@ -136,12 +133,12 @@
   </div>
 </section>
 
-<!-- Elementor: container (column) > heading + text + button -->
-<section class="cta">
+<!-- Elementor: container (column; background --c-dark) > heading + text + button -->
+<section class="cta dark">
   <div class="wrap reveal">
     <h2>Egy kakaós csiga ma délután?</h2>
     <p>Ugorjon be, vagy hívjon előre, és félretesszük.</p>
-    <a class="btn btn-primary pulse" href="tel:+36709783795">06 70 978 3795</a>
+    <a class="btn btn-primary pulse" href="tel:+36709783795" data-magnetic>06 70 978 3795</a>
   </div>
 </section>
 </main>
@@ -158,5 +155,7 @@
   </div>
 </footer>
 <script src="main.js"></script>
+<script src="wow.js"></script>
+<script type="module" src="hero3d.js"></script>
 </body>
 </html>
