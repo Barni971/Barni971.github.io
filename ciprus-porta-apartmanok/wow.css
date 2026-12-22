@@ -1,0 +1,71 @@
+/* Webster wow kit: depth and motion. Flex-friendly: nothing here changes layout.
+   Needs the site's :root colours (--c-dark, --c-bg, --c-accent ...). Link it AFTER style.css. */
+
+/* reveal */
+.js .reveal { opacity: 0; transform: translateY(28px) scale(.985); transition: opacity .8s cubic-bezier(.2,.7,.2,1) var(--delay, 0ms), transform .8s cubic-bezier(.2,.7,.2,1) var(--delay, 0ms); }
+.js .reveal.in { opacity: 1; transform: none; }
+.js .reveal.from-left { transform: translateX(-36px); } .js .reveal.from-right { transform: translateX(36px); }
+.js .reveal.zoom { transform: scale(.92); }
+.js .reveal.in.from-left, .js .reveal.in.from-right, .js .reveal.in.zoom { transform: none; }
+
+/* 3D tilt cards with glare */
+[data-tilt] { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transform-style: preserve-3d;
+  transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .4s; will-change: transform; position: relative; isolation: isolate; }
+[data-tilt].tilting { transition: transform .08s linear, box-shadow .4s; box-shadow: 0 30px 60px -20px rgba(0,0,0,.35); }
+[data-tilt]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(420px circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,.35), transparent 45%); z-index: 2; }
+[data-tilt].tilting::after { opacity: 1; }
+[data-tilt] .pop { transform: translateZ(40px); }   /* children that float above the card */
+
+/* layered depth */
+.depth { box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px -8px rgba(0,0,0,.12), 0 32px 64px -24px rgba(0,0,0,.18); }
+.glass { background: color-mix(in srgb, var(--c-bg, #fff) 14%, transparent); backdrop-filter: blur(14px) saturate(1.3);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3); border: 1px solid rgba(255,255,255,.22); }
+.lift { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; }
+.lift:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -18px rgba(0,0,0,.3); }
+
+/* magnetic CTA with a soft pulse */
+[data-magnetic] { transform: translate(var(--tx, 0), var(--ty, 0)); transition: transform .25s cubic-bezier(.2,.7,.2,1); position: relative; }
+.pulse { box-shadow: 0 0 0 0 color-mix(in srgb, var(--c-accent, #c8a26b) 60%, transparent); animation: wow-pulse 2.6s infinite; }
+@keyframes wow-pulse { 70% { box-shadow: 0 0 0 16px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+
+/* parallax layers */
+[data-depth] { transform: translate3d(0, var(--py, 0), 0); will-change: transform; }
+
+/* hero: slow Ken Burns photo, animated gradient mesh, film grain, 3D stage */
+.kenburns { animation: wow-kb 22s ease-in-out infinite alternate; transform-origin: 60% 40%; }
+@keyframes wow-kb { from { transform: scale(1.02); } to { transform: scale(1.14) translate(-1.5%, -1%); } }
+.mesh-bg { background:
+    radial-gradient(60% 80% at 15% 20%, color-mix(in srgb, var(--c-accent, #c8a26b) 38%, transparent), transparent 60%),
+    radial-gradient(50% 60% at 85% 30%, color-mix(in srgb, var(--c-bg-alt, #e9dfd0) 55%, transparent), transparent 65%),
+    radial-gradient(70% 70% at 60% 100%, color-mix(in srgb, var(--c-dark, #1d2a24) 70%, transparent), transparent 70%),
+    var(--c-dark, #1d2a24);
+  background-size: 140% 140%; animation: wow-mesh 18s ease-in-out infinite alternate; }
+@keyframes wow-mesh { to { background-position: 100% 60%; } }
+.grain { position: relative; }
+.grain::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .09; mix-blend-mode: overlay; z-index: 1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.hero3d { position: relative; width: 100%; min-height: 420px; aspect-ratio: 1 / 1; max-width: 640px; opacity: 0; transition: opacity 1.2s ease; }
+.hero3d.hero3d-on { opacity: 1; }
+.hero3d canvas { display: block; width: 100% !important; height: 100% !important; }
+
+/* moving trust marquee */
+.marquee { overflow: hidden; display: flex; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee > .track { display: flex; flex-wrap: nowrap; gap: 48px; flex-shrink: 0; padding-right: 48px; animation: wow-marquee 32s linear infinite; }
+@keyframes wow-marquee { to { transform: translateX(-100%); } }
+
+/* gradient headline accent and underline draw */
+.text-gradient { background: linear-gradient(100deg, var(--c-accent, #c8a26b), color-mix(in srgb, var(--c-accent, #c8a26b) 45%, #fff)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.draw { background: linear-gradient(var(--c-accent, #c8a26b), var(--c-accent, #c8a26b)) 0 92% / 0 .12em no-repeat; transition: background-size 1s cubic-bezier(.2,.7,.2,1) .3s; }
+.in .draw, .draw.in { background-size: 100% .12em; }
+
+/* reading progress + header state */
+.wow-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 1000; transform-origin: 0 50%; transform: scaleX(var(--p, 0)); background: var(--c-accent, #c8a26b); }
+.site-header { transition: background .3s, box-shadow .3s, padding .3s; }
+.site-header.scrolled { box-shadow: 0 10px 30px -12px rgba(0,0,0,.25); }
+
+@media (max-width: 760px) { .hero3d { min-height: 300px; max-width: 100%; } }
+@media (prefers-reduced-motion: reduce) {
+  .kenburns, .mesh-bg, .marquee > .track, .pulse { animation: none; }
+  [data-tilt], [data-depth], [data-magnetic] { transform: none; }
+}
